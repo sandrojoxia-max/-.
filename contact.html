@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact FAQs | Healthy Living With Rachel Wilkins</title>
+    <meta
+      name="description"
+      content="Get in touch with Certified Health Coach Rachel Wilkins for 1:1 online nutrition coaching, workshops, or general practice questions."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <header class="site-header">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu" />
+      <div class="container site-header__bar">
+        <a href="/index.html" class="site-header__brand">Rachel Wilkins</a>
+
+        <nav class="site-header__nav" aria-label="Primary">
+          <a href="/about.html">About</a>
+          <a href="/programs.html">Programs</a>
+          <a href="/plans.html">Plans</a>
+          <a href="/blog.html">Blog</a>
+          <a href="/podcast.html">Podcast</a>
+          <a href="/contact.html" class="is-active" aria-current="page">Contact</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <a href="/plans.html#book" class="btn btn--teal site-header__cta">Book Session</a>
+          <label for="nav-toggle" class="nav-toggle-label" aria-label="Open or close navigation menu">
+            <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6" /><line x1="4" y1="12" x2="20" y2="12" /><line x1="4" y1="18" x2="20" y2="18" /></svg>
+            <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+          </label>
+        </div>
+      </div>
+
+      <nav class="site-header__mobile-drawer" aria-label="Mobile">
+        <a href="/about.html">About</a>
+        <a href="/programs.html">Programs</a>
+        <a href="/plans.html">Plans</a>
+        <a href="/blog.html">Blog</a>
+        <a href="/podcast.html">Podcast</a>
+        <a href="/contact.html" class="is-active" aria-current="page">Contact</a>
+        <div class="mobile-cta">
+          <a href="/plans.html#book" class="btn btn--teal btn--full">Book Session</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="page-hero__kicker">Direct Inquiries FAQs</p>
+          <h1 class="page-hero__title">Let's Connect</h1>
+          <p class="page-hero__lead">
+            Have a question about food sensitivities, multi-week plans, or
+            corporate nutrition workshops? Send a note and Rachel will reply
+            within one business day.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-form-card">
+              <h2 class="contact-form-card__title">Send a Message</h2>
+              <p class="contact-form-card__lead">
+                Prefer to choose a session time directly? You can also visit the
+                <a href="/plans.html#book" class="link-underline">online booking studio</a>.
+              </p>
+
+              <form class="footer-form" action="#contact-confirmed" method="get">
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="page-contact-first">First Name *</label>
+                    <input id="page-contact-first" name="firstName" type="text" required placeholder="Clara" />
+                  </div>
+                  <div class="field">
+                    <label for="page-contact-last">Last Name *</label>
+                    <input id="page-contact-last" name="lastName" type="text" required placeholder="Dawson" />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="page-contact-email">Email *</label>
+                    <input id="page-contact-email" name="email" type="email" required placeholder="clara@example.com" />
+                  </div>
+                  <div class="field">
+                    <label for="page-contact-phone">Phone (Optional)</label>
+                    <input id="page-contact-phone" name="phone" type="tel" placeholder="(503) 555-0120" />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="page-contact-topic">Inquiry Topic</label>
+                  <select id="page-contact-topic" name="topic">
+                    <option value="coaching">1:1 Online Coaching Consultations</option>
+                    <option value="plans">4-Week or 12-Week Coaching Plans</option>
+                    <option value="workshops">Group Workshops Corporate Talks</option>
+                    <option value="podcast">Podcast Questions Media</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="page-contact-message">Message *</label>
+                  <textarea
+                    id="page-contact-message"
+                    name="message"
+                    rows="5"
+                    required
+                    minlength="8"
+                    placeholder="Share your main health goals or questions..."
+                  ></textarea>
+                </div>
+
+                <div id="contact-confirmed" class="target-notice" role="status">
+                  <div class="target-notice__head">
+                    <span>Message Received</span>
+                    <a href="/contact.html" class="target-notice__dismiss">Dismiss</a>
+                  </div>
+                  <p>
+                    Thank you for reaching out. Rachel reviews all messages
+                    personally and responds within one business day.
+                  </p>
+                </div>
+
+                <div>
+                  <button type="submit" class="btn btn--teal btn--lg">Send Message</button>
+                </div>
+              </form>
+            </div>
+
+            <div>
+              <aside class="contact-info-panel" aria-label="Practice Information">
+                <h2>Practice Details</h2>
+                <ul class="contact-info-panel__list">
+                  <li>
+                    <strong>Email</strong>
+                    <a href="mailto:hello@rachelwilkins.co" class="link-underline">hello@rachelwilkins.co</a>
+                  </li>
+                  <li>
+                    <strong>Phone</strong>
+                    <span class="tabular-nums">(503) 555-0194</span>
+                  </li>
+                  <li>
+                    <strong>Online Video Hours</strong>
+                    <span>Monday - Friday, 9:00 AM - 5:00 PM PT</span>
+                  </li>
+                  <li>
+                    <strong>Practice Base</strong>
+                    <span>Portland, Oregon · Serving Clients Online Worldwide</span>
+                  </li>
+                </ul>
+              </aside>
+
+              <h2 class="faq-heading">Frequently Asked Questions</h2>
+              <div class="faq-list">
+                <details class="faq-item" open>
+                  <summary>How do 1:1 online video sessions work?</summary>
+                  <p>
+                    After booking, you receive a brief dietary and lifestyle
+                    intake form and a private video link. Every session concludes
+                    with a written action roadmap sent to your inbox.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary>How do I apply the 10% HEALTH promo code?</summary>
+                  <p>
+                    Enter code <strong>HEALTH</strong> in the promo field when
+                    submitting your reservation on the Plans page. Your 10%
+                    first-session discount is applied directly on confirmation
+                    ($54 instead of $60 for an Online Consultation).
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary>Can I reschedule if my work calendar changes?</summary>
+                  <p>
+                    Yes. Any individual consultation or package session can be
+                    rescheduled free of charge up to 24 hours in advance.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary>Do you work with specific dietary preferences?</summary>
+                  <p>
+                    Yes. Meal structures are customized around plant-forward,
+                    omnivorous, gluten-free, dairy-free, and low-FODMAP needs
+                    without rigid calorie counting.
+                  </p>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-split">
+        <div class="footer-connect">
+          <div class="footer-connect__inner">
+            <h2 class="footer-connect__title">Ready to Begin?</h2>
+            <p class="footer-connect__lead">
+              Reserve a 30-minute Discovery Chemistry Call or a 90-minute Online
+              Consultation in the booking studio.
+            </p>
+            <a href="/plans.html#book" class="btn btn--stone">Reserve a Session</a>
+            <div class="footer-connect__info">
+              <span>Email: <a href="mailto:hello@rachelwilkins.co">hello@rachelwilkins.co</a></span>
+              <span>Phone: (503) 555-0194</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-newsletter">
+          <div class="footer-newsletter__inner">
+            <h2 class="footer-newsletter__title">Get My Weekly Health Tips</h2>
+            <p class="footer-newsletter__lead">
+              One calm Tuesday note with seasonal whole-food recipes and digestion guides.
+            </p>
+            <form class="footer-form" action="#newsletter-confirmed" method="get">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="news-first">First Name *</label>
+                  <input id="news-first" name="newsFirst" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="news-last">Last Name *</label>
+                  <input id="news-last" name="newsLast" type="text" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="news-email">Email *</label>
+                <input id="news-email" name="newsEmail" type="email" required />
+              </div>
+              <label class="checkbox-field">
+                <input type="checkbox" name="consent" required />
+                <span>Yes, subscribe me to your weekly wellness newsletter.*</span>
+              </label>
+              <div id="newsletter-confirmed" class="target-notice" role="status">
+                <div class="target-notice__head">
+                  <span>Subscribed</span>
+                  <a href="/contact.html" class="target-notice__dismiss">Dismiss</a>
+                </div>
+                <p>Welcome. Your next Tuesday wellness letter is on its way.</p>
+              </div>
+              <div>
+                <button type="submit" class="btn btn--teal">Subscribe</button>
+              </div>
+            </form>
+          </div>
+          <div class="footer-newsletter__bottom">
+            <nav class="footer-newsletter__links" aria-label="Footer">
+              <a href="/about.html">About</a>
+              <a href="/programs.html">Programs</a>
+              <a href="/plans.html">Plans</a>
+              <a href="/blog.html">Blog</a>
+              <a href="/podcast.html">Podcast</a>
+              <a href="/contact.html">Contact</a>
+            </nav>
+            <p>© 2026 Rachel Wilkins Wellness</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

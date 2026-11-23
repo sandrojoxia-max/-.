@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Healthy Feed | Healthy Living With Rachel Wilkins</title>
+    <meta
+      name="description"
+      content="Read practical nutrition guides, digestion strategies, and podcast highlights from Certified Health Coach Rachel Wilkins."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <header class="site-header">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu" />
+      <div class="container site-header__bar">
+        <a href="/index.html" class="site-header__brand">Rachel Wilkins</a>
+
+        <nav class="site-header__nav" aria-label="Primary">
+          <a href="/about.html">About</a>
+          <a href="/programs.html">Programs</a>
+          <a href="/plans.html">Plans</a>
+          <a href="/blog.html" class="is-active" aria-current="page">Blog</a>
+          <a href="/podcast.html">Podcast</a>
+          <a href="/contact.html">Contact</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <a href="/plans.html#book" class="btn btn--teal site-header__cta">Book Session</a>
+          <label for="nav-toggle" class="nav-toggle-label" aria-label="Open or close navigation menu">
+            <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6" /><line x1="4" y1="12" x2="20" y2="12" /><line x1="4" y1="18" x2="20" y2="18" /></svg>
+            <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+          </label>
+        </div>
+      </div>
+
+      <nav class="site-header__mobile-drawer" aria-label="Mobile">
+        <a href="/about.html">About</a>
+        <a href="/programs.html">Programs</a>
+        <a href="/plans.html">Plans</a>
+        <a href="/blog.html" class="is-active" aria-current="page">Blog</a>
+        <a href="/podcast.html">Podcast</a>
+        <a href="/contact.html">Contact</a>
+        <div class="mobile-cta">
+          <a href="/plans.html#book" class="btn btn--teal btn--full">Book Session</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="page-hero__kicker">Articles Practical Guides</p>
+          <h1 class="page-hero__title">The Healthy Feed</h1>
+          <p class="page-hero__lead">
+            Evidence-informed essays on digestive ease, grounded meal prep,
+            and sustainable daily habits you can put into practice this week.
+          </p>
+        </div>
+      </section>
+
+      <section id="feed" class="journal-section section-anchor">
+        <div class="container">
+          <input type="radio" name="journal-filter" id="filter-all" class="journal-filter__radio" checked />
+          <input type="radio" name="journal-filter" id="filter-digestion" class="journal-filter__radio" />
+          <input type="radio" name="journal-filter" id="filter-nutrition" class="journal-filter__radio" />
+          <input type="radio" name="journal-filter" id="filter-podcast" class="journal-filter__radio" />
+
+          <div class="journal-controls">
+            <div>
+              <p class="section-header-split__kicker">Browse By Topic</p>
+              <h2 class="section-header-split__title">Recent Coaching Notes</h2>
+            </div>
+
+            <div class="journal-filter__bar" role="radiogroup" aria-label="Filter articles by category">
+              <label for="filter-all">All</label>
+              <label for="filter-digestion">Digestion</label>
+              <label for="filter-nutrition">Nutrition</label>
+              <label for="filter-podcast">Podcast</label>
+            </div>
+          </div>
+
+          <div class="journal-grid">
+            <article class="journal-card" data-cat="digestion">
+              <div>
+                <div class="journal-card__media media-fallback">
+                  <img
+                    src="https://static.wixstatic.com/media/84770f_f71e059da194464ca76edc5ecb244112~mv2.jpg/v1/fit/w_800,h_600,al_c,q_90/file.webp" alt="photo"/>
+                </div>
+                <div class="journal-card__body">
+                  <div class="journal-card__meta">
+                    <strong>Digestion</strong>
+                    <span aria-hidden="true">·</span>
+                    <span>November 12, 2026</span>
+                    <span aria-hidden="true">·</span>
+                    <span>4 min read</span>
+                  </div>
+                  <h3 class="journal-card__title">
+                    Resetting Your Morning Digestion Before Your First Coffee
+                  </h3>
+                  <p class="journal-card__excerpt">
+                    Why warm mineral hydration, gentle fiber, and meal spacing
+                    set up steady gut motility and calmer afternoon focus.
+                  </p>
+                </div>
+              </div>
+              <div class="journal-card__footer">
+                <a href="#article-digestion" class="link-underline">Read Full Guide</a>
+              </div>
+            </article>
+
+            <article class="journal-card" data-cat="nutrition">
+              <div>
+                <div class="journal-card__media media-fallback">
+                  <img
+                    src="https://static.wixstatic.com/media/11062b_d8bb465fddec4667a4f0f13fef38db7c~mv2.jpg/v1/fit/w_800,h_600,al_c,q_90/file.webp" alt="photo"
+                  />
+                </div>
+                <div class="journal-card__body">
+                  <div class="journal-card__meta">
+                    <strong>Nutrition</strong>
+                    <span aria-hidden="true">·</span>
+                    <span>November 4, 2026</span>
+                    <span aria-hidden="true">·</span>
+                    <span>5 min read</span>
+                  </div>
+                  <h3 class="journal-card__title">
+                    The 20-Minute Kitchen Reset That Eliminates Weeknight Decision Fatigue
+                  </h3>
+                  <p class="journal-card__excerpt">
+                    How prepping three versatile base ingredients on Sunday
+                    evening keeps whole-food weeknight dinners effortless.
+                  </p>
+                </div>
+              </div>
+              <div class="journal-card__footer">
+                <a href="#article-nutrition" class="link-underline">Read Full Guide</a>
+              </div>
+            </article>
+
+            <article class="journal-card" data-cat="podcast">
+              <div>
+                <div class="journal-card__media media-fallback">
+                  <img
+                    src="https://static.wixstatic.com/media/11062b_6cd731e4371f45828cf1f34e65d2fc30~mv2.jpg/v1/fit/w_800,h_600,al_c,q_90/file.webp" alt="photo"
+                  />
+                </div>
+                <div class="journal-card__body">
+                  <div class="journal-card__meta">
+                    <strong>Podcast</strong>
+                    <span aria-hidden="true">·</span>
+                    <span>October 28, 2026</span>
+                    <span aria-hidden="true">·</span>
+                    <span>28 min listen</span>
+                  </div>
+                  <h3 class="journal-card__title">
+                    healthy smoothies are important
+                  </h3>
+                  <p class="journal-card__excerpt">
+                    smooties made with fruits or vegetables
+                    helps ourbody to digest everything in
+                    the future faster and we can have a 
+                    better digestion and a better health.
+                  </p>
+                </div>
+              </div>
+              <div class="journal-card__footer">
+                <a href="#article-podcast" class="link-underline">Read Episode Notes</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pure-CSS :target Reader Modals -->
+    <div id="article-digestion" class="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-digestion-title">
+      <div class="article-modal__dialog">
+        <div class="article-modal__top">
+          <div class="journal-card__meta">
+            <strong>Digestion</strong>
+            <span aria-hidden="true">·</span>
+            <span>November 12, 2026</span>
+            <span aria-hidden="true">·</span>
+            <span>4 min read</span>
+          </div>
+          <a href="#feed" class="article-modal__close" aria-label="Close guide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+          </a>
+        </div>
+
+        <h2 id="modal-digestion-title" class="article-modal__title">
+          Resetting Your Morning Digestion Before Your First Coffee
+        </h2>
+
+        <div class="article-modal__prose">
+          <p>
+            Reaching for espresso on an empty stomach within ten minutes of
+            waking spikes stomach acidity and cortisol at the exact moment your
+            migrating motor complex is finishing overnight housekeeping. For
+            many clients, that single habit explains why bloating begins before
+            noon.
+          </p>
+          <p>
+            Start instead with 12 ounces of warm filtered water paired with a
+            pinch of sea salt or a squeeze of fresh lemon, followed by 10 minutes
+            of natural daylight before breakfast. Within 30 minutes of waking,
+            aim for 25-30 grams of easy-to-digest protein alongside cooked
+            fiber—such as chia oats, sautéed greens, or softly poached eggs.
+          </p>
+          <p>
+            Once food is in your stomach, enjoying coffee mid-morning supports
+            steady focus without irritating the gastric lining or triggering a
+            10:30 a.m. energy crash.
+          </p>
+        </div>
+
+        <div class="article-modal__takeaways">
+          <p>Key Action Steps</p>
+          <ul>
+            <li>Hydrate with 12 oz warm water before caffeine every morning.</li>
+            <li>Anchor breakfast with 25-30g protein and gentle soluble fiber.</li>
+            <li>Leave 3.5 to 4 hours between meals so gut motility completes cleanly.</li>
+          </ul>
+        </div>
+
+        <div class="article-modal__actions">
+          <a href="#feed" class="link-underline">Back to The Healthy Feed</a>
+          <a href="/plans.html#book" class="btn btn--teal">Book a Gut Review</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="article-nutrition" class="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-nutrition-title">
+      <div class="article-modal__dialog">
+        <div class="article-modal__top">
+          <div class="journal-card__meta">
+            <strong>Nutrition</strong>
+            <span aria-hidden="true">·</span>
+            <span>November 4, 2026</span>
+            <span aria-hidden="true">·</span>
+            <span>5 min read</span>
+          </div>
+          <a href="#feed" class="article-modal__close" aria-label="Close guide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+          </a>
+        </div>
+
+        <h2 id="modal-nutrition-title" class="article-modal__title">
+          The 20-Minute Kitchen Reset That Eliminates Weeknight Decision Fatigue
+        </h2>
+
+        <div class="article-modal__prose">
+          <p>
+            Most busy professionals do not abandon healthy eating because they
+            lack discipline—they abandon it on Wednesday at 6:30 p.m. when
+            every ingredient requires full prep from scratch.
+          </p>
+          <p>
+            Instead of packing five identical Tupperware meals on Sunday,
+            prepare three flexible building blocks in 20 minutes: one tray of
+            olive-oil roasted root vegetables, one pot of soaked quinoa or wild
+            rice, and one bright herb-tahini dressing.
+          </p>
+          <p>
+            Those three components pair effortlessly with quick weekday
+            proteins—pan-seared salmon, roasted chickpeas, or rotisserie
+            chicken—giving you five distinct 10-minute dinners without repeating
+            the same meal twice.
+          </p>
+        </div>
+
+        <div class="article-modal__takeaways">
+          <p>Sunday 20-Minute Checklist</p>
+          <ul>
+            <li>Roast two sheet pans of seasonal vegetables at 400°F.</li>
+            <li>Batch-cook one whole grain or legume base for quick lunches.</li>
+            <li>Blend one jar of lemon-herb or sesame-ginger dressing for the week.</li>
+          </ul>
+        </div>
+
+        <div class="article-modal__actions">
+          <a href="#feed" class="link-underline">Back to The Healthy Feed</a>
+          <a href="/plans.html#book" class="btn btn--teal">Book a Meal Audit</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="article-podcast" class="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-podcast-title">
+      <div class="article-modal__dialog">
+        <div class="article-modal__top">
+          <div class="journal-card__meta">
+            <strong>Podcast</strong>
+            <span aria-hidden="true">·</span>
+            <span>October 28, 2026</span>
+            <span aria-hidden="true">·</span>
+            <span>28 min listen</span>
+          </div>
+          <a href="#feed" class="article-modal__close" aria-label="Close episode notes">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+          </a>
+        </div>
+
+        <h2 id="modal-podcast-title" class="article-modal__title">
+          Episode 42: Breaking the Stress-Cortisol Loop Without Strict Rules
+        </h2>
+
+        <div class="article-modal__prose">
+          <p>
+            When your nervous system stays in sympathetic overdrive late into
+            the evening, digestive enzyme output drops and blood sugar swings
+            intensify the next morning—even when your food choices look clean on
+            paper.
+          </p>
+          <p>
+            In Episode 42, Rachel walks through a 12-minute post-work transition
+            protocol: stepping away from screens at 5:30 p.m., taking three slow
+            physiological sighs before cooking, and swapping late-night snacks
+            for warm chamomile or ginger tea.
+          </p>
+        </div>
+
+        <div class="article-modal__takeaways">
+          <p>Episode Highlights</p>
+          <ul>
+            <li>04:15 — Why stress blunts stomach acid and post-meal comfort.</li>
+            <li>12:40 — The 12-minute workday shutdown ritual before dinner.</li>
+            <li>21:10 — Evening hydration and magnesium-rich whole-food snacks.</li>
+          </ul>
+        </div>
+
+        <div class="article-modal__actions">
+          <a href="/podcast.html" class="link-underline">Browse All Podcast Episodes</a>
+          <a href="/plans.html#book" class="btn btn--teal">Book a Consultation</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-split">
+        <div class="footer-connect">
+          <div class="footer-connect__inner">
+            <h2 class="footer-connect__title">Let's Connect</h2>
+            <p class="footer-connect__lead">
+              Have a question about food sensitivities or 1:1 coaching availability?
+              Send Rachel a note anytime.
+            </p>
+            <a href="/contact.html" class="btn btn--stone">Contact Rachel</a>
+            <div class="footer-connect__info">
+              <span>Email: <a href="mailto:hello@rachelwilkins.co">hello@rachelwilkins.co</a></span>
+              <span>Phone: (503) 555-0194</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-newsletter">
+          <div class="footer-newsletter__inner">
+            <h2 class="footer-newsletter__title">Get My Weekly Health Tips</h2>
+            <p class="footer-newsletter__lead">
+              One calm Tuesday note with seasonal whole-food recipes and digestion guides.
+            </p>
+            <form class="footer-form" action="#newsletter-confirmed" method="get">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="news-first">First Name *</label>
+                  <input id="news-first" name="newsFirst" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="news-last">Last Name *</label>
+                  <input id="news-last" name="newsLast" type="text" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="news-email">Email *</label>
+                <input id="news-email" name="newsEmail" type="email" required />
+              </div>
+              <label class="checkbox-field">
+                <input type="checkbox" name="consent" required />
+                <span>Yes, subscribe me to your weekly wellness newsletter.*</span>
+              </label>
+              <div id="newsletter-confirmed" class="target-notice" role="status">
+                <div class="target-notice__head">
+                  <span>Subscribed</span>
+                  <a href="/blog.html" class="target-notice__dismiss">Dismiss</a>
+                </div>
+                <p>Welcome. Your next Tuesday wellness letter is on its way.</p>
+              </div>
+              <div>
+                <button type="submit" class="btn btn--teal">Subscribe</button>
+              </div>
+            </form>
+          </div>
+          <div class="footer-newsletter__bottom">
+            <nav class="footer-newsletter__links" aria-label="Footer">
+              <a href="/about.html">About</a>
+              <a href="/programs.html">Programs</a>
+              <a href="/plans.html">Plans</a>
+              <a href="/blog.html">Blog</a>
+              <a href="/podcast.html">Podcast</a>
+              <a href="/contact.html">Contact</a>
+            </nav>
+            <p>© 2026 Rachel Wilkins Wellness</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
