@@ -15,12 +15,6 @@ body {
   line-height: 1.6;
   color: darkslategray;
   background-color: white;
-  -webkit-font-smoothing: antialiased;
-}
-
-::-moz-selection {
-  background-color: rgba(245, 222, 179, 0.45);
-  color: darkslategray;
 }
 
 ::selection {

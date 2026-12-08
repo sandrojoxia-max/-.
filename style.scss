@@ -55,9 +55,23 @@ body {
   line-height: 1.6;
   color: $color-ink;
   background-color: $color-white;
-  -webkit-font-smoothing: antialiased;
+}
+@keyframes reveal {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.photo-column {
+  /* Tall enough to scroll through */
+  min-height: 900px;
 }
 
+.sticky-photo {
+  position: sticky;
+  top: 24px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
 ::selection {
   background-color: rgba($color-sand, 0.45);
   color: $color-ink;
